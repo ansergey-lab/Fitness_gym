@@ -1,0 +1,88 @@
+/* style.css — Дополнительные стили для лендинга BeFit */
+
+/* Импортируем шрифт (опционально) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- Hero секция с фоновым изображением --- */
+#hero {
+    background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.8)), 
+                url('https://placehold.co/1920x1080/1a1f2b/FFFFFF/png?text=Fitness+Background') center/cover no-repeat;
+    background-attachment: fixed; /* Эффект параллакса (опционально) */
+}
+
+/* --- Стили для карточек абонементов --- */
+.card {
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card .card-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card .content {
+    flex-grow: 1;
+}
+
+/* Стиль для иконок в карточках */
+.card .fa-check.has-text-success {
+    margin-right: 0.5rem;
+}
+.card .fa-times.has-text-danger {
+    margin-right: 0.5rem;
+}
+
+/* --- Стили для кнопок --- */
+.button.is-large {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* --- Стили для футера --- */
+.footer a:hover {
+    color: white !important;
+    text-decoration: underline;
+}
+
+/* --- Адаптивность для мобильных (фиксы Bulma) --- */
+@media screen and (max-width: 768px) {
+    .title.is-1 {
+        font-size: 2.5rem;
+    }
+    .section {
+        padding: 3rem 1.5rem;
+    }
+    #hero .buttons .button {
+        width: 100%;
+        margin: 0.25rem 0;
+    }
+    .column.is-one-quarter {
+        margin-bottom: 2rem;
+    }
+}
+
+/* --- Улучшение доступности (Accessibility) --- */
+:focus-visible {
+    outline: 3px solid hsl(141, 71%, 48%);
+    outline-offset: 2px;
+}
+
+/* Контрастность для футера */
+.footer .has-text-grey-light {
+    color: #b0b0b0 !important; /* Чуть темнее для лучшей контрастности */
+}

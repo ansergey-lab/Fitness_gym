@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeFit | Платформа твоего фитнес-клуба</title>
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Подключаем наш собственный CSS файл (стили ниже) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Хедер (Шапка сайта) -->
+    <nav class="navbar is-dark" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item has-text-weight-bold is-size-4" href="#">
+                    <i class="fas fa-dumbbell"></i> BeFit
+                </a>
+                <!-- Бургер-меню для мобильных устройств -->
+                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasic">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+
+            <div id="navbarBasic" class="navbar-menu">
+                <div class="navbar-start">
+                    <a href="#" class="navbar-item">Главная</a>
+                    <a href="#clubs" class="navbar-item">Клубы</a>
+                    <a href="#services" class="navbar-item">Тренировки</a>
+                    <a href="#pricing" class="navbar-item">Цены</a>
+                    <a href="#contact" class="navbar-item">Контакты</a>
+                </div>
+
+                <div class="navbar-end">
+                    <div class="navbar-item">
+                        <div class="buttons">
+                            <a href="#trial-form" class="button is-success is-outlined">
+                                <strong>Тест-драйв</strong>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный экран (Hero Section) -->
+    <section class="hero is-medium has-background-dark" id="hero">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-white">
+                    Преобрази своё тело с <span class="has-text-success">BeFit</span>
+                </h1>
+                <h2 class="subtitle is-4 has-text-light mt-5">
+                    Персональные тренировки, умный бассейн, SPA и комьюнити единомышленников. Без скрытых условий.
+                </h2>
+                <!-- Кнопки CTA (как у Spirit Fitness) -->
+                <div class="buttons is-centered mt-6">
+                    <a href="#trial-form" class="button is-success is-large">
+                        <span class="icon"><i class="fas fa-calendar-check"></i></span>
+                        <span>Начать тест-драйв</span>
+                    </a>
+                    <a href="#pricing" class="button is-light is-large is-outlined">
+                        <span class="icon"><i class="fas fa-tag"></i></span>
+                        <span>Выбрать абонемент</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок преимуществ (Ключевые особенности) -->
+    <section class="section" id="benefits">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered">Почему выбирают <span class="has-text-success">BeFit</span></h2>
+            <div class="columns is-multiline mt-6">
+                <div class="column is-one-quarter has-text-centered">
+                    <span class="icon is-large has-text-success">
+                        <i class="fas fa-clock fa-3x"></i>
+                    </span>
+                    <h3 class="title is-5 mt-3">Круглосуточно</h3>
+                    <p>Клубы работают 24/7 для твоего удобства.</p>
+                </div>
+                <div class="column is-one-quarter has-text-centered">
+                    <span class="icon is-large has-text-success">
+                        <i class="fas fa-people-group fa-3x"></i>
+                    </span>
+                    <h3 class="title is-5 mt-3">Групповые программы</h3>
+                    <p>Йога, CrossFit, растяжка и единоборства.</p>
+                </div>
+                <div class="column is-one-quarter has-text-centered">
+                    <span class="icon is-large has-text-success">
+                        <i class="fas fa-water fa-3x"></i>
+                    </span>
+                    <h3 class="title is-5 mt-3">SPA & Бассейн</h3>
+                    <p>25-метровый бассейн, джакузи, сауна и массаж.</p>
+                </div>
+                <div class="column is-one-quarter has-text-centered">
+                    <span class="icon is-large has-text-success">
+                        <i class="fas fa-mobile-screen-button fa-3x"></i>
+                    </span>
+                    <h3 class="title is-5 mt-3">Умное приложение</h3>
+                    <p>Запись в 1 клик, трекинг прогресса и челленджи.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок услуг (Абонементы) - из ТЗ "Screen 2" -->
+    <section class="section has-background-light" id="pricing">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered">Абонементы и цены</h2>
+            <p class="subtitle is-5 has-text-centered">Выбери свой путь к здоровью. Прозрачные цены без переплат.</p>
+
+            <div class="columns is-centered mt-6">
+                <!-- Карточка абонемента для взрослого -->
+                <div class="column is-4">
+                    <div class="card has-text-centered">
+                        <div class="card-content">
+                            <p class="title is-4">
+                                <i class="fas fa-user has-text-success"></i> Взрослый
+                            </p>
+                            <p class="title is-1 mt-4">3 500 ₽</p>
+                            <p class="subtitle is-6">в месяц</p>
+                            <div class="content">
+                                <p><i class="fas fa-check has-text-success"></i> Тренажерный зал</p>
+                                <p><i class="fas fa-check has-text-success"></i> Групповые тренировки</p>
+                                <p><i class="fas fa-check has-text-success"></i> Бассейн по будням</p>
+                                <p><i class="fas fa-times has-text-danger"></i> SPA зона</p>
+                                <p><i class="fas fa-times has-text-danger"></i> Массаж</p>
+                            </div>
+                            <a href="#" class="button is-success is-fullwidth">Выбрать</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Карточка абонемента Премиум -->
+                <div class="column is-4">
+                    <div class="card has-text-centered is-success is-outlined" style="border: 2px solid hsl(141, 71%, 48%);">
+                        <div class="card-content">
+                            <p class="title is-4">
+                                <i class="fas fa-crown has-text-warning"></i> Премиум
+                            </p>
+                            <p class="title is-1 mt-4">5 900 ₽</p>
+                            <p class="subtitle is-6">в месяц</p>
+                            <div class="content">
+                                <p><i class="fas fa-check has-text-success"></i> Тренажерный зал</p>
+                                <p><i class="fas fa-check has-text-success"></i> Любые групповые</p>
+                                <p><i class="fas fa-check has-text-success"></i> Бассейн без ограничений</p>
+                                <p><i class="fas fa-check has-text-success"></i> SPA (сауна, джакузи)</p>
+                                <p><i class="fas fa-check has-text-success"></i> 1 массаж в месяц</p>
+                            </div>
+                            <a href="#" class="button is-success is-fullwidth">Выбрать</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Карточка абонемента для ребёнка -->
+                <div class="column is-4">
+                    <div class="card has-text-centered">
+                        <div class="card-content">
+                            <p class="title is-4">
+                                <i class="fas fa-child has-text-success"></i> Детский
+                            </p>
+                            <p class="title is-1 mt-4">2 900 ₽</p>
+                            <p class="subtitle is-6">в месяц</p>
+                            <div class="content">
+                                <p><i class="fas fa-check has-text-success"></i> Детский бассейн</p>
+                                <p><i class="fas fa-check has-text-success"></i> ОФП с тренером</p>
+                                <p><i class="fas fa-check has-text-success"></i> Единоборства</p>
+                                <p><i class="fas fa-times has-text-danger"></i> Тренажерный зал</p>
+                                <p><i class="fas fa-times has-text-danger"></i> SPA зона</p>
+                            </div>
+                            <a href="#" class="button is-success is-fullwidth">Выбрать</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок SPA и Бассейн (детализация) -->
+    <section class="section" id="spa">
+        <div class="container">
+            <div class="columns is-vcentered">
+                <div class="column is-6">
+                    <h2 class="title is-2">SPA и Бассейн</h2>
+                    <p class="subtitle is-5">Место для полного расслабления и восстановления после тренировки</p>
+                    <div class="content">
+                        <p><i class="fas fa-check-circle has-text-success"></i> <strong>25-метровый бассейн</strong> — 4 дорожки для свободного плавания.</p>
+                        <p><i class="fas fa-check-circle has-text-success"></i> <strong>Детский бассейн и джакузи</strong> — для самых маленьких и комфортного отдыха.</p>
+                        <p><i class="fas fa-check-circle has-text-success"></i> <strong>SPA-комплекс</strong> — финская сауна, хаммам, солярий.</p>
+                        <p><i class="fas fa-check-circle has-text-success"></i> <strong>Массаж</strong> — классический, спортивный, лимфодренажный.</p>
+                    </div>
+                    <a href="#" class="button is-success is-light">Подробнее о SPA</a>
+                </div>
+                <div class="column is-6">
+                    <figure class="image">
+                        <img src="https://placehold.co/600x400/2c3e50/FFFFFF/png?text=SPA+%26+Pool" alt="Изображение бассейна и SPA зоны" style="border-radius: 12px;">
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок формы (Анкета из "Screen 3") -->
+    <section class="section has-background-light" id="trial-form">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-half">
+                    <div class="box">
+                        <h3 class="title is-3 has-text-centered">Запись на тест-драйв</h3>
+                        <p class="subtitle is-6 has-text-centered">Оставь контакты — наш дежурный тренер свяжется с тобой для подбора времени.</p>
+                        <form>
+                            <div class="field">
+                                <label class="label">Ваше имя</label>
+                                <div class="control has-icons-left">
+                                    <input class="input" type="text" placeholder="Например, Анна">
+                                    <span class="icon is-small is-left"><i class="fas fa-user"></i></span>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <label class="label">Номер телефона</label>
+                                <div class="control has-icons-left">
+                                    <input class="input" type="tel" placeholder="+7 (999) 123-45-67">
+                                    <span class="icon is-small is-left"><i class="fas fa-phone"></i></span>
+                                </div>
+                            </div>
+
+                            <div class="field mt-6">
+                                <div class="control">
+                                    <button class="button is-success is-fullwidth is-large">
+                                        <span class="icon"><i class="fas fa-paper-plane"></i></span>
+                                        <span>Отправить</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер (подвал) -->
+    <footer class="footer has-background-dark has-text-white" id="contact">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-4">
+                    <h5 class="title is-5 has-text-white"><i class="fas fa-dumbbell"></i> BeFit</h5>
+                    <p class="has-text-grey-light">Платформа для тех, кто хочет быть в форме. Прозрачно, доступно, результативно.</p>
+                </div>
+                <div class="column is-2">
+                    <h6 class="title is-6 has-text-white">Навигация</h6>
+                    <ul class="has-text-grey-light">
+                        <li><a href="#" class="has-text-grey-light">Главная</a></li>
+                        <li><a href="#" class="has-text-grey-light">О нас</a></li>
+                        <li><a href="#pricing" class="has-text-grey-light">Цены</a></li>
+                    </ul>
+                </div>
+                <div class="column is-3">
+                    <h6 class="title is-6 has-text-white">Контакты</h6>
+                    <ul class="has-text-grey-light">
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, 1</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 000-00-00</li>
+                        <li><i class="fas fa-envelope"></i> info@befit.ru</li>
+                    </ul>
+                </div>
+                <div class="column is-3">
+                    <h6 class="title is-6 has-text-white">Мы в соцсетях</h6>
+                    <div class="buttons are-small">
+                        <a href="#" class="button is-dark"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="button is-dark"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="button is-dark"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="has-background-grey">
+            <div class="has-text-centered has-text-grey-light">
+                &copy; 2026 BeFit. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Простой скрипт для бургер-меню -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+            if ($navbarBurgers.length > 0) {
+                $navbarBurgers.forEach(el => {
+                    el.addEventListener('click', () => {
+                        const target = el.dataset.target;
+                        const $target = document.getElementById(target);
+                        el.classList.toggle('is-active');
+                        $target.classList.toggle('is-active');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
